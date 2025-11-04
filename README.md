@@ -28,12 +28,20 @@ Try to guess the secret number between 1 and 30.
 The program will tell you if your guess is too high or too low until you get it right.
 
 
+
 ## 💡 Technologies Used
 
 - Python 3
 - Built-in module: random
 
 
-## 👩‍💻 Author
+
+##  Screenshot
+
+![Guessing Game Screenshot](guess.png)
+
+
+
+### 👩‍💻 Author
 
 Made with 💛 by **Cristina Palomino**
